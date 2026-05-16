@@ -1,0 +1,24 @@
+# === SECRET FILES — NEVER COMMIT THESE ===
+# This is the most important line in this file.
+# Your API keys live in .env. If this gets pushed to GitHub,
+# anyone on the internet can use your keys and rack up charges.
+.env
+task.md
+implementationPlan.md
+# === PYTHON VIRTUAL ENVIRONMENT ===
+# The venv folder contains thousands of library files installed on YOUR machine.
+# It doesn't belong in Git — other developers recreate it from requirements.txt instead.
+venv/
+.venv/
+
+# === PYTHON CACHE FILES ===
+# Python creates these automatically when it runs your code.
+# They're machine-specific and change constantly — no value in tracking them.
+__pycache__/
+*.pyc
+*.pyo
+
+# === OS-GENERATED FILES ===
+# Windows and macOS create these automatically. Not part of your project.
+.DS_Store
+Thumbs.db
